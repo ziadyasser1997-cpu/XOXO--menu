@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="ar">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>قائمة XOXO</title>
+  <style>
+    @page { size: A4; margin: 20mm; }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #0b0b0b;
+      color: #e9d8a6;
+      margin: 0;
+      print-color-adjust: exact;
+      -webkit-print-color-adjust: exact;
+    }
+    .sheet {
+      width: 210mm;
+      min-height: 297mm;
+      padding: 24mm 18mm;
+      box-sizing: border-box;
+      background: linear-gradient(180deg, #0b0b0b 0%, #0b0b0b 100%);
+      border: 1px solid rgba(233,216,166,0.06);
+    }
+    header {
+      text-align: center;
+      margin-bottom: 12px;
+    }
+    h1 {
+      font-size: 34px;
+      letter-spacing: 6px;
+      margin: 6px 0 2px 0;
+      color: #f7e7b6;
+      font-weight: 600;
+    }
+    .subtitle { color: #d9c892; font-size: 12px; margin-bottom: 18px; }
+    .columns { display: flex; gap: 28px; }
+    .col { flex: 1; }
+    section { margin-bottom: 14px; }
+    .section-title { font-weight: 600; color: #f3df9e; margin-bottom: 8px; font-size: 16px; }
+    .item { display: flex; justify-content: space-between; gap: 12px; padding: 6px 0; border-bottom: 1px dashed rgba(233,216,166,0.06); }
+    .name { color: #fff; display:flex; align-items:center; gap:10px; }
+    .icon { width:36px; height:36px; object-fit:cover; border-radius:6px; display:inline-block; }
+    .price { color: #e9d8a6; min-width: 60px; text-align: right; }
+    .small { font-size: 12px; color: #c9b686; }
+    footer { margin-top: 18px; text-align: center; font-size: 12px; color: #caa; }
+  </style>
+</head>
+<body>
+  <div class="sheet">
+    <header>
+      <h1>قائمة XOXO</h1>
+      <div class="subtitle">طازج ومريح — مصمم بعناية</div>
+    </header>
+
+    <div class="columns">
+      <div class="col">
+        <section>
+          <div class="section-title">☕ مشروبات ساخنة</div>
+          <div class="item"><div class="name">شاي</div><div class="price">20 ج.م</div></div>
+          <div class="item"><div class="name">قهوة</div><div class="price">25 ج.م</div></div>
+          <div class="item"><div class="name">إسبريسو</div><div class="price">35 ج.م</div></div>
+          <div class="item"><div class="name">نسكافيه</div><div class="price">45 ج.م</div></div>
+          <div class="item"><div class="name">لاتيه</div><div class="price">50 ج.م</div></div>
+          <div class="item"><div class="name">كابتشينو</div><div class="price">50 ج.م</div></div>
+          <div class="item"><div class="name">شوكولاتة ساخنة</div><div class="price">50</div></div>
+          <div class="item"><div class="name">سيدر ساخن بالقرفة</div><div class="price">40</div></div>
+          
+        </section>
+
+        <section>
+          <div class="section-title">🥤 مشروبات باردة ومميزة</div>
+          <div class="item"><div class="name">فرابي</div><div class="price">60 ج.م</div></div>
+          <div class="item"><div class="name">موخيتو</div><div class="price">50 ج.م</div></div>
+          <div class="item"><div class="name">ميلك شيك</div><div class="price">50 ج.م</div></div>
+          <div class="item"><div class="name">بيبسي</div><div class="price">25 ج.م</div></div>
+          <div class="item"><div class="name">7 أب</div><div class="price">25 ج.م</div></div>
+          <div class="item"><div class="name">ريد بول</div><div class="price">75 ج.م</div></div>
+          <div class="item"><div class="name">ايس كوفي</div><div class="price">50 ج.م</div></div>
+          <div class="item"><div class="name">ايس لاتيه</div><div class="price">50 ج.م</div></div>
+          <div class="item"><div class="name">ايس موكا</div><div class="price">50 ج.م</div></div>
+          <div class="item"><div class="name">ايس وايت موكا</div><div class="price">50 ج.م</div></div>
+          <div class="item"><div class="name">ماء</div><div class="price">10 ج.م</div></div>
+           <div class="item"><div class="name">ماء كبير</div><div class="price">15 ج.م</div></div>
+        </section>
+
+        <section>
+          <div class="section-title">عصائر طازجة</div>
+          <div class="item"><div class="name">عصير مانجو</div><div class="price">50 ج.م</div></div>
+          <div class="item"><div class="name">عصير فراولة</div><div class="price">50 ج.م</div></div>
+          <div class="item"><div class="name">موز بالحليب</div><div class="price">55 ج.م</div></div>
+          <div class="item"><div class="name">عصير برتقال</div><div class="price">40 ج.م</div></div>
+          
+        </section>
+      </div>
+
+      <div class="col">
+        <section>
+          <div class="section-title">🥪 ساندوتشات</div>
+          <div class="item"><div class="name">استربس</div><div class="price">50 ج.م</div></div>
+          <div class="item"><div class="name">برجر </div><div class="price">50 ج.م</div></div>
+          <div class="item"><div class="name">برجر جبن</div><div class="price">60 ج.م</div></div>
+          <div class="item"><div class="name">كفتة الحاتي</div><div class="price">60 ج.م</div></div>
+          <div class="item"><div class="name">بطاطس مقلية</div><div class="price">25-40-50 ج.م</div></div>
+          <div class="item"><div class="name">حواوشي</div><div class="price">65 ج.م</div></div>
+            <div class="item"><div class="name">اتشيكن بوب كورن بالبطاطس</div><div class="price">65 ج.م</div></div>
+        </section>
+        <section>
+           <div class="section-title">🥪 فطار </div>
+           <div class="item"><div class="name">كرواسون جبنه </div><div class="price">45 ج.م</div>
+          <div class="item"><div class="name">كلب ساندوتش </div><div class="price">55 ج.م</div>
+           <div class="item"><div class="name">ساندوتش تونا</div><div class="price">60 ج.م</div></div>
+          </section>
+
+        <section style="margin-top:24px;">
+          <div class="section-title">الإضافات والنكهات المتاحة</div>
+          <div class="small">صوصات: صوص الكراميل • صوص الشوكولاتة</div>
+          <div class="small" style="margin-top:6px;">نكهات: الفانيليا • التوت الأزرق • البندق • اللوتس</div>
+        </section>
+
+        <section style="margin-top:32px;">
+          <div class="small">للمزيد من التحديثات والطلبات المخصصة، اسأل موظفينا.</div>
+        </section>
+      </div>
+    </div>
+<h1>01110073738</h1>
+    <footer>شكرًا لزيارتكم — استمتعوا بوقتك</footer>
+  </div>
+</body>
+</html>
